@@ -1,0 +1,15 @@
+![](http://i.imgur.com/q8Z7Hij.png)  
+
+# SubLib
+
+Mods using SubLib
+
+* [Rpg Inventory](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki)  
+* [BMA: Berserker, Mage and Archer Class](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki)  
+* [UmbraLux: Necromancer and Paladin Class](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki)  
+* [PetBuddy Mod (currently unavailable)]()  
+
+
+## Downloads
+
+[SubLib v1.0](http://adf.ly/1eQd2T)
