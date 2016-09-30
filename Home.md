@@ -7,7 +7,7 @@ Mods using SubLib
 * [Rpg Inventory](https://github.com/ArtixAllMighty/Rpg-Inventory-2016/wiki)  
 * [BMA: Berserker, Mage and Archer Class](https://github.com/ArtixAllMighty/Rpg-Addon-BerserkMageArcher/wiki)  
 * [UmbraLux: Necromancer and Paladin Class](https://github.com/ArtixAllMighty/Rpg-Addon-UmbraLux/wiki)  
-* [PetBuddy Mod (currently unavailable)]()  
+* [PetBuddy Mod](https://github.com/ArtixAllMighty/PetBuddy2016/wiki)  
 
 
 ## Downloads
