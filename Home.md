@@ -11,5 +11,7 @@ Mods using SubLib
 
 
 ## Downloads
+[SubLib v1.1](http://adf.ly/1eV8LR)
 
+### Older Downloads
 [SubLib v1.0](http://adf.ly/1eQd2T)
